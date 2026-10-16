@@ -1,4 +1,4 @@
-`namespace Example7
+namespace Example7
 {
     internal class Program
     {
@@ -46,4 +46,4 @@
             Console.WriteLine($"You mark of {mark} equates to an Attard grade of {grade}");
         }
     }
-}`
+}
