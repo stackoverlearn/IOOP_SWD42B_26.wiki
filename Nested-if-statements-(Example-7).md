@@ -1,4 +1,4 @@
-`namespace Example7
+``namespace Example7
 {
     internal class Program
     {
@@ -47,4 +47,3 @@
         }
     }
 }
-`
