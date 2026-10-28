@@ -1,6 +1,4 @@
 ```C#
-using System.Runtime.InteropServices.Marshalling;
-
 namespace Example2
 {
     internal class Program
